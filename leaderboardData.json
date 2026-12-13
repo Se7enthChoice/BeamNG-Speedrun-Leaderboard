@@ -1376,6 +1376,59 @@
         {
           "place": 4,
           "run": {
+            "id": "z0g59pjy",
+            "weblink": "https://www.speedrun.com/beamngdrive/runs/z0g59pjy",
+            "game": "kdk5medm",
+            "level": "rdqgvvm9",
+            "category": "wkpy8gjk",
+            "videos": {
+              "links": [
+                {
+                  "uri": "https://youtu.be/Tt0khu8GVro"
+                }
+              ]
+            },
+            "comment": null,
+            "status": {
+              "status": "verified",
+              "examiner": "j2qkdroj",
+              "verify-date": "2026-12-12T17:09:17Z"
+            },
+            "players": [
+              {
+                "rel": "user",
+                "id": "j9zzd9v8",
+                "uri": "https://www.speedrun.com/api/v1/users/j9zzd9v8"
+              }
+            ],
+            "date": "2026-12-08",
+            "date-time": "2026-12-08T22:51:26Z",
+            "submitted": "2026-12-08T22:51:26Z",
+            "times": {
+              "primary": "PT57.134S",
+              "primary_t": 57.134,
+              "realtime": "PT57.134S",
+              "realtime_t": 57.134,
+              "realtime_noloads": null,
+              "realtime_noloads_t": 0,
+              "ingame": null,
+              "ingame_t": 0
+            },
+            "system": {
+              "platform": "8gej2n93",
+              "emulated": false,
+              "region": null
+            },
+            "splits": null,
+            "values": {
+              "wl334d6l": "9qjxgz0l",
+              "9l77k57l": "klrn00w1"
+            }
+          }
+        },
+        {
+          "place": 5,
+          "run": {
             "id": "zgjn77jz",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/zgjn77jz",
             "game": "kdk5medm",
@@ -1427,7 +1480,7 @@
           }
         },
         {
-          "place": 5,
+          "place": 6,
           "run": {
             "id": "y2e80k7y",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/y2e80k7y",
@@ -1480,7 +1533,7 @@
           }
         },
         {
-          "place": 6,
+          "place": 7,
           "run": {
             "id": "mrr6l44m",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/mrr6l44m",
@@ -1533,7 +1586,7 @@
           }
         },
         {
-          "place": 7,
+          "place": 8,
           "run": {
             "id": "ylojn1xy",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/ylojn1xy",
@@ -1586,7 +1639,7 @@
           }
         },
         {
-          "place": 8,
+          "place": 9,
           "run": {
             "id": "m3n432wy",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/m3n432wy",
@@ -1639,7 +1692,7 @@
           }
         },
         {
-          "place": 9,
+          "place": 10,
           "run": {
             "id": "m3nwvkdy",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/m3nwvkdy",
@@ -1692,7 +1745,7 @@
           }
         },
         {
-          "place": 10,
+          "place": 11,
           "run": {
             "id": "mrx792dm",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/mrx792dm",
@@ -1745,7 +1798,7 @@
           }
         },
         {
-          "place": 11,
+          "place": 12,
           "run": {
             "id": "yv6xqvez",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/yv6xqvez",
@@ -1798,7 +1851,7 @@
           }
         },
         {
-          "place": 12,
+          "place": 13,
           "run": {
             "id": "m72ko64z",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/m72ko64z",
@@ -1851,7 +1904,7 @@
           }
         },
         {
-          "place": 13,
+          "place": 14,
           "run": {
             "id": "z01qgley",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/z01qgley",
@@ -1904,7 +1957,7 @@
           }
         },
         {
-          "place": 14,
+          "place": 15,
           "run": {
             "id": "yd6n4lxz",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/yd6n4lxz",
@@ -1957,7 +2010,7 @@
           }
         },
         {
-          "place": 15,
+          "place": 16,
           "run": {
             "id": "ydl4xojz",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/ydl4xojz",
@@ -2010,7 +2063,7 @@
           }
         },
         {
-          "place": 16,
+          "place": 17,
           "run": {
             "id": "mk2pw9vm",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/mk2pw9vm",
@@ -2063,7 +2116,7 @@
           }
         },
         {
-          "place": 17,
+          "place": 18,
           "run": {
             "id": "yojnkv0m",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/yojnkv0m",
@@ -35199,6 +35252,59 @@
         {
           "place": 1,
           "run": {
+            "id": "y2o1jk7m",
+            "weblink": "https://www.speedrun.com/beamngdrive/runs/y2o1jk7m",
+            "game": "kdk5medm",
+            "level": "ldygrnrd",
+            "category": "wkpy8gjk",
+            "videos": {
+              "links": [
+                {
+                  "uri": "https://youtu.be/y_D-g9Ygws4"
+                }
+              ]
+            },
+            "comment": null,
+            "status": {
+              "status": "verified",
+              "examiner": "j4645lw8",
+              "verify-date": "2026-12-07T20:54:12Z"
+            },
+            "players": [
+              {
+                "rel": "user",
+                "id": "j2qkdroj",
+                "uri": "https://www.speedrun.com/api/v1/users/j2qkdroj"
+              }
+            ],
+            "date": "2026-12-04",
+            "date-time": "2026-12-04T18:34:39Z",
+            "submitted": "2026-12-04T18:34:39Z",
+            "times": {
+              "primary": "PT22.098S",
+              "primary_t": 22.098,
+              "realtime": "PT22.098S",
+              "realtime_t": 22.098,
+              "realtime_noloads": null,
+              "realtime_noloads_t": 0,
+              "ingame": null,
+              "ingame_t": 0
+            },
+            "system": {
+              "platform": "8gej2n93",
+              "emulated": false,
+              "region": null
+            },
+            "splits": null,
+            "values": {
+              "2lgzqdq8": "8142o5wl",
+              "9l77k57l": "klrn00w1"
+            }
+          }
+        },
+        {
+          "place": 2,
+          "run": {
             "id": "z5q7x7gz",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/z5q7x7gz",
             "game": "kdk5medm",
@@ -35232,59 +35338,6 @@
               "primary_t": 23.651,
               "realtime": "PT23.651S",
               "realtime_t": 23.651,
-              "realtime_noloads": null,
-              "realtime_noloads_t": 0,
-              "ingame": null,
-              "ingame_t": 0
-            },
-            "system": {
-              "platform": "8gej2n93",
-              "emulated": false,
-              "region": null
-            },
-            "splits": null,
-            "values": {
-              "2lgzqdq8": "8142o5wl",
-              "9l77k57l": "klrn00w1"
-            }
-          }
-        },
-        {
-          "place": 2,
-          "run": {
-            "id": "zxr4vlgz",
-            "weblink": "https://www.speedrun.com/beamngdrive/runs/zxr4vlgz",
-            "game": "kdk5medm",
-            "level": "ldygrnrd",
-            "category": "wkpy8gjk",
-            "videos": {
-              "links": [
-                {
-                  "uri": "https://youtu.be/ATTzmY9VjTs"
-                }
-              ]
-            },
-            "comment": null,
-            "status": {
-              "status": "verified",
-              "examiner": "zxz6y148",
-              "verify-date": "2026-07-06T00:59:31Z"
-            },
-            "players": [
-              {
-                "rel": "user",
-                "id": "j2qkdroj",
-                "uri": "https://www.speedrun.com/api/v1/users/j2qkdroj"
-              }
-            ],
-            "date": "2026-07-05",
-            "date-time": "2026-07-05T16:24:13Z",
-            "submitted": "2026-07-05T16:29:01Z",
-            "times": {
-              "primary": "PT23.824S",
-              "primary_t": 23.824,
-              "realtime": "PT23.824S",
-              "realtime_t": 23.824,
               "realtime_noloads": null,
               "realtime_noloads_t": 0,
               "ingame": null,
@@ -36679,6 +36732,59 @@
         {
           "place": 1,
           "run": {
+            "id": "yl8k9o2z",
+            "weblink": "https://www.speedrun.com/beamngdrive/runs/yl8k9o2z",
+            "game": "kdk5medm",
+            "level": "ldygrnrd",
+            "category": "wkpy8gjk",
+            "videos": {
+              "links": [
+                {
+                  "uri": "https://www.youtube.com/watch?v=a1iqkEAL8jQ"
+                }
+              ]
+            },
+            "comment": null,
+            "status": {
+              "status": "verified",
+              "examiner": "j2qkdroj",
+              "verify-date": "2026-12-12T17:07:34Z"
+            },
+            "players": [
+              {
+                "rel": "user",
+                "id": "j0lrdy3j",
+                "uri": "https://www.speedrun.com/api/v1/users/j0lrdy3j"
+              }
+            ],
+            "date": "2026-12-07",
+            "date-time": "2026-12-07T20:56:36Z",
+            "submitted": "2026-12-07T21:07:42Z",
+            "times": {
+              "primary": "PT33.386S",
+              "primary_t": 33.386,
+              "realtime": "PT33.386S",
+              "realtime_t": 33.386,
+              "realtime_noloads": null,
+              "realtime_noloads_t": 0,
+              "ingame": null,
+              "ingame_t": 0
+            },
+            "system": {
+              "platform": "8gej2n93",
+              "emulated": false,
+              "region": null
+            },
+            "splits": null,
+            "values": {
+              "2lgzqdq8": "mln66pjq",
+              "9l77k57l": "klrn00w1"
+            }
+          }
+        },
+        {
+          "place": 2,
+          "run": {
             "id": "y6wnnl0z",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/y6wnnl0z",
             "game": "kdk5medm",
@@ -36730,7 +36836,7 @@
           }
         },
         {
-          "place": 2,
+          "place": 3,
           "run": {
             "id": "ylp69lxm",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/ylp69lxm",
@@ -36783,7 +36889,7 @@
           }
         },
         {
-          "place": 3,
+          "place": 4,
           "run": {
             "id": "znjogk7m",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/znjogk7m",
@@ -36836,7 +36942,7 @@
           }
         },
         {
-          "place": 4,
+          "place": 5,
           "run": {
             "id": "yw3d2d3m",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/yw3d2d3m",
@@ -36889,7 +36995,7 @@
           }
         },
         {
-          "place": 5,
+          "place": 6,
           "run": {
             "id": "y2vrqj6z",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/y2vrqj6z",
@@ -36942,7 +37048,7 @@
           }
         },
         {
-          "place": 6,
+          "place": 7,
           "run": {
             "id": "me9eve8z",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/me9eve8z",
@@ -36995,7 +37101,7 @@
           }
         },
         {
-          "place": 7,
+          "place": 8,
           "run": {
             "id": "m78p4jwz",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/m78p4jwz",
@@ -37048,7 +37154,7 @@
           }
         },
         {
-          "place": 8,
+          "place": 9,
           "run": {
             "id": "me6rn90z",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/me6rn90z",
@@ -37101,7 +37207,7 @@
           }
         },
         {
-          "place": 9,
+          "place": 10,
           "run": {
             "id": "meodd2qz",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/meodd2qz",
@@ -37154,7 +37260,7 @@
           }
         },
         {
-          "place": 10,
+          "place": 11,
           "run": {
             "id": "ylk581nz",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/ylk581nz",
@@ -37207,7 +37313,7 @@
           }
         },
         {
-          "place": 11,
+          "place": 12,
           "run": {
             "id": "y658qx0z",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/y658qx0z",
@@ -37260,7 +37366,7 @@
           }
         },
         {
-          "place": 12,
+          "place": 13,
           "run": {
             "id": "y82nkrdy",
             "weblink": "https://www.speedrun.com/beamngdrive/runs/y82nkrdy",
